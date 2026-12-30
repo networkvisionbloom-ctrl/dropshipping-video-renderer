@@ -1,0 +1,2 @@
+import React from 'react'; import type {ProductProps} from '../compositions/ProductShowcase'; import {FadeUp,ProductImage,SceneBase} from './shared';
+export const CtaScene:React.FC<{product:ProductProps}>=({product})=><SceneBase><FadeUp><ProductImage product={product}/></FadeUp><FadeUp delay={10}><div style={{fontSize:64,fontWeight:900,textAlign:'center',color:'#8ed8ff'}}>{product.ctaText}</div></FadeUp><FadeUp delay={20}><div style={{fontSize:42,fontWeight:700,textAlign:'center'}}>{product.storeName}</div></FadeUp></SceneBase>;

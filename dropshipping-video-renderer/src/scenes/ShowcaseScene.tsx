@@ -1,0 +1,2 @@
+import React from 'react'; import type {ProductProps} from '../compositions/ProductShowcase'; import {FadeUp,ProductImage,SceneBase} from './shared';
+export const ShowcaseScene:React.FC<{product:ProductProps}>=({product})=><SceneBase><FadeUp><div style={{fontSize:38,fontWeight:700,color:'#8ed8ff'}}>MADE FOR EVERYDAY</div></FadeUp><FadeUp delay={8}><ProductImage product={product} large/></FadeUp><FadeUp delay={18}><div style={{fontSize:52,fontWeight:800,textAlign:'center'}}>{product.title}</div></FadeUp></SceneBase>;
